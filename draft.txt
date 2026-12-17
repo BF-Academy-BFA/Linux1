@@ -1,0 +1,7 @@
+1.
+2. ligne1: seulement dans livraison-demo/dat on retrouve notes.txt.gz
+ligne2 : dans les deux on retrouve config.txt avec debug=true qui les differe
+3a4
+le 1er à 3 ligne alors que le 2eme 4 lignes
+journal.log se trouve seulement dans reception
+3.les 2 sont identique

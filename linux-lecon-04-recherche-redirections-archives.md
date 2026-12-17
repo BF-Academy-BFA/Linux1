@@ -22,12 +22,12 @@
 
 Avant d'exécuter une commande, **le shell remplace** les motifs génériques par la liste des noms qui correspondent. La commande reçoit donc déjà la liste finale.
 
-| Motif | Signification | Exemple |
-|---|---|---|
-| `*` | N'importe quelle suite de caractères (même vide) | `*.log` |
-| `?` | Exactement un caractère | `?.txt` |
-| `[abc]` | Un caractère parmi `a`, `b` ou `c` | `fichier[123].txt` |
-| `[a-z]` | Un caractère dans l'intervalle | `[0-9]*` |
+| Motif   | Signification                                    | Exemple            |
+| ------- | ------------------------------------------------ | ------------------ |
+| `*`     | N'importe quelle suite de caractères (même vide) | `*.log`            |
+| `?`     | Exactement un caractère                          | `?.txt`            |
+| `[abc]` | Un caractère parmi `a`, `b` ou `c`               | `fichier[123].txt` |
+| `[a-z]` | Un caractère dans l'intervalle                   | `[0-9]*`           |
 
 Remarques :
 
